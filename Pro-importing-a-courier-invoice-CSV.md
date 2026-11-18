@@ -2,7 +2,7 @@
 
 With the Pro add-on active, the dashboard shows **Preview a courier invoice CSV** below the method table. It turns a courier's invoice export into cost records on the matching orders, without retyping.
 
-![Invoice CSV preview panel](https://raw.githubusercontent.com/Vertex-Systems-Network/shipping-cost-monitor-for-woocommerce/main/assets/docs/images/pro-invoice-panel.png)
+![Invoice CSV preview panel](https://raw.githubusercontent.com/Vertex-Systems-Network/wpessential-shipping-cost-monitor-for-woocommerce/main/assets/docs/images/pro-invoice-panel.png)
 
 ## Privacy first: where your file goes
 
@@ -57,7 +57,7 @@ Click **Save current mapping** and give it a name. Next time, after choosing a f
 
 Click **Match first 50 valid rows**. Each row gets a state:
 
-![Column mapping and match results](https://raw.githubusercontent.com/Vertex-Systems-Network/shipping-cost-monitor-for-woocommerce/main/assets/docs/images/pro-mapping-and-review.png)
+![Column mapping and match results](https://raw.githubusercontent.com/Vertex-Systems-Network/wpessential-shipping-cost-monitor-for-woocommerce/main/assets/docs/images/pro-mapping-and-review.png)
 
 The **Validation / match result** column shows one of these:
 
