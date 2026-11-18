@@ -1,10 +1,10 @@
-# Shipping Cost Monitor for WooCommerce: user guide
+# WPEssential Shipping Margin Monitor for WooCommerce: user guide
 
-> The same guide is built into the plugin: **Plugins → Shipping Cost Monitor for WooCommerce → Documentation**. The Pro add-on lives in [shipping-cost-monitor-pro-for-woocommerce](https://github.com/Vertex-Systems-Network/shipping-cost-monitor-pro-for-woocommerce) and needs the free plugin.
+> The same guide is built into the plugin: **Plugins → WPEssential Shipping Margin Monitor for WooCommerce → Documentation**. The Pro add-on lives in [wpessential-shipping-margin-monitor-pro-for-woocommerce](https://github.com/Vertex-Systems-Network/wpessential-shipping-cost-monitor-pro-for-woocommerce) and needs the free plugin.
 
-This guide explains every screen, field and number in **Shipping Cost Monitor for WooCommerce** (free) and its **Pro add-on**. It is written for store owners and the people who reconcile courier bills, not for developers. Developer hooks are in the last chapter.
+This guide explains every screen, field and number in **WPEssential Shipping Margin Monitor for WooCommerce** (free) and its **Pro add-on**. It is written for store owners and the people who reconcile courier bills, not for developers. Developer hooks are in the last chapter.
 
-![The Shipping Cost Monitor dashboard](https://raw.githubusercontent.com/Vertex-Systems-Network/shipping-cost-monitor-for-woocommerce/main/assets/docs/images/dashboard-overview.png)
+![The Shipping Margin Monitor dashboard](https://raw.githubusercontent.com/Vertex-Systems-Network/wpessential-shipping-cost-monitor-for-woocommerce/main/assets/docs/images/dashboard-overview.png)
 
 ## What the plugin answers
 
