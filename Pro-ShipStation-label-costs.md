@@ -2,7 +2,7 @@
 
 If you buy labels in ShipStation, Pro can read the label prices and send them through the same review-and-match flow as an invoice CSV. It is **read-only**: it never buys, voids or changes labels in ShipStation, and never changes orders on its own.
 
-![ShipStation connection card](https://raw.githubusercontent.com/Vertex-Systems-Network/shipping-cost-monitor-for-woocommerce/main/assets/docs/images/pro-shipstation-connect.png)
+![ShipStation connection card](https://raw.githubusercontent.com/Vertex-Systems-Network/wpessential-shipping-cost-monitor-for-woocommerce/main/assets/docs/images/pro-shipstation-connect.png)
 
 ## Important: label price is not the final bill
 
