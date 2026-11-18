@@ -58,7 +58,7 @@ All require `manage_woocommerce`, a nonce from the dashboard data, and POST.
 
 ## Building the plugins
 
-Free and Pro live in separate repositories ([free](https://github.com/Vertex-Systems-Network/shipping-cost-monitor-for-woocommerce), [Pro](https://github.com/Vertex-Systems-Network/shipping-cost-monitor-pro-for-woocommerce)). Each runs the same GitHub Actions workflow (`.github/workflows/build-installable-zip.yml`), which checks out both repositories and always builds both ZIPs. It checks the Free/Pro contract, generates each plugin's PSR-4 autoloader, runs PHP 8.1–8.4 lint, checks versions and checks the free package for Pro code. There is no npm or JavaScript build step; the admin UI uses WordPress's bundled React (`wp.element`).
+Free and Pro live in separate repositories ([free](https://github.com/Vertex-Systems-Network/wpessential-shipping-cost-monitor-for-woocommerce), [Pro](https://github.com/Vertex-Systems-Network/wpessential-shipping-cost-monitor-pro-for-woocommerce)). Each runs the same GitHub Actions workflow (`.github/workflows/build-installable-zip.yml`), which checks out both repositories and always builds both ZIPs. It checks the Free/Pro contract, generates each plugin's PSR-4 autoloader, runs PHP 8.1–8.4 lint, checks versions and checks the free package for Pro code. There is no npm or JavaScript build step; the admin UI uses WordPress's bundled React (`wp.element`).
 
 ## Pro distribution
 
