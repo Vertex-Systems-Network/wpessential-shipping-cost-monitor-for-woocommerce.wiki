@@ -1,17 +1,17 @@
 # 3. Recording a cost on an order
 
-The free plugin adds a **Shipping Cost Monitor** section to every order's edit screen, under the shipping address.
+The free plugin adds a **Shipping Margin Monitor** section to every order's edit screen, under the shipping address.
 
-![Order edit screen with the Shipping Cost Monitor section](https://raw.githubusercontent.com/Vertex-Systems-Network/shipping-cost-monitor-for-woocommerce/main/assets/docs/images/order-editor-full.png)
+![Order edit screen with the Shipping Margin Monitor section](https://raw.githubusercontent.com/Vertex-Systems-Network/wpessential-shipping-cost-monitor-for-woocommerce/main/assets/docs/images/order-editor-full.png)
 
 ## Step by step
 
 1. Go to **WooCommerce → Orders** and open the order.
-2. Find **Shipping Cost Monitor** in the right-hand column of the order details.
+2. Find **Shipping Margin Monitor** in the right-hand column of the order details.
 3. Fill in the fields below.
 4. Click **Update** (top right, in **Order actions**). The cost is saved only when the order is saved.
 
-![The cost fields close up](https://raw.githubusercontent.com/Vertex-Systems-Network/shipping-cost-monitor-for-woocommerce/main/assets/docs/images/order-editor-cost-fields.png)
+![The cost fields close up](https://raw.githubusercontent.com/Vertex-Systems-Network/wpessential-shipping-cost-monitor-for-woocommerce/main/assets/docs/images/order-editor-cost-fields.png)
 
 ## Every field
 
