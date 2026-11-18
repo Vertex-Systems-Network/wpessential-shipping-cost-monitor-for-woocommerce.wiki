@@ -1,8 +1,8 @@
 # 4. Reading the dashboard
 
-Open **WooCommerce → Shipping Cost Monitor**.
+Open **WooCommerce → Shipping Margin Monitor**.
 
-![Full dashboard of the free plugin](https://raw.githubusercontent.com/Vertex-Systems-Network/shipping-cost-monitor-for-woocommerce/main/assets/docs/images/dashboard-full-free.png)
+![Full dashboard of the free plugin](https://raw.githubusercontent.com/Vertex-Systems-Network/wpessential-shipping-cost-monitor-for-woocommerce/main/assets/docs/images/dashboard-full-free.png)
 
 ## The header
 
@@ -17,7 +17,7 @@ Set **From** and **To**, then click **Update report**. The default is the last 3
 
 ## The four cards
 
-![The four summary cards](https://raw.githubusercontent.com/Vertex-Systems-Network/shipping-cost-monitor-for-woocommerce/main/assets/docs/images/dashboard-metrics.png)
+![The four summary cards](https://raw.githubusercontent.com/Vertex-Systems-Network/wpessential-shipping-cost-monitor-for-woocommerce/main/assets/docs/images/dashboard-metrics.png)
 
 Using the [six example orders](Key-ideas-evidence-tax-and-currency#the-six-example-orders-used-in-this-guide):
 
@@ -69,7 +69,7 @@ Each card lists one value per currency, separated by `·`, for example `USD 92.0
 
 ## Cost by shipping method
 
-![Comparable shipping cost by method](https://raw.githubusercontent.com/Vertex-Systems-Network/shipping-cost-monitor-for-woocommerce/main/assets/docs/images/dashboard-method-table.png)
+![Comparable shipping cost by method](https://raw.githubusercontent.com/Vertex-Systems-Network/wpessential-shipping-cost-monitor-for-woocommerce/main/assets/docs/images/dashboard-method-table.png)
 
 One row per shipping method and currency. An order with two shipping methods is grouped under their combination.
 
@@ -84,7 +84,7 @@ The **Shipping charged** column includes order C, but **Variance** does not. Row
 
 ## The lower cards
 
-![Lower cards](https://raw.githubusercontent.com/Vertex-Systems-Network/shipping-cost-monitor-for-woocommerce/main/assets/docs/images/dashboard-pro-card-and-rules.png)
+![Lower cards](https://raw.githubusercontent.com/Vertex-Systems-Network/wpessential-shipping-cost-monitor-for-woocommerce/main/assets/docs/images/dashboard-pro-card-and-rules.png)
 
 - **Currency-separated order summary** is a reminder of how variance is calculated. When there are no eligible orders it reads **"No eligible shipping orders found"** and explains which orders count.
 - **Pro add-on** appears only when Pro is not installed. With Pro active this space shows the invoice import panel ([chapter 6](Pro-importing-a-courier-invoice-CSV)).
