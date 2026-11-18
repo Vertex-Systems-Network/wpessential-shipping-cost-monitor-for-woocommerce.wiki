@@ -10,4 +10,4 @@
 8. [Troubleshooting and FAQ](Troubleshooting-and-FAQ)
 9. [For developers: hooks and data](For-developers-hooks-and-data)
 
-[Pro repository](https://github.com/Vertex-Systems-Network/shipping-cost-monitor-pro-for-woocommerce)
+[Pro repository](https://github.com/Vertex-Systems-Network/wpessential-shipping-cost-monitor-pro-for-woocommerce)
