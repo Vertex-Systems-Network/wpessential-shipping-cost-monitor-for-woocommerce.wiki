@@ -15,13 +15,13 @@
 **From WordPress.org** (once published):
 
 1. In WordPress go to **Plugins → Add New**.
-2. Search for **Shipping Cost Monitor for WooCommerce**.
+2. Search for **WPEssential Shipping Margin Monitor for WooCommerce**.
 3. Click **Install Now**, then **Activate**.
 
 **From a ZIP file:**
 
 1. Go to **Plugins → Add New → Upload Plugin**.
-2. Choose `shipping-cost-monitor-for-woocommerce.zip` and click **Install Now**.
+2. Choose `wpessential-shipping-margin-monitor-for-woocommerce.zip` and click **Install Now**.
 3. Click **Activate Plugin**.
 
 If WooCommerce is not active, WordPress will not activate the plugin and shows that it requires WooCommerce. Activate WooCommerce first.
@@ -29,15 +29,15 @@ If WooCommerce is not active, WordPress will not activate the plugin and shows t
 ## Install the Pro add-on
 
 1. Make sure the free plugin is installed and active.
-2. Upload `shipping-cost-monitor-pro-for-woocommerce.zip` under **Plugins → Add New → Upload Plugin** and activate it.
+2. Upload `wpessential-shipping-margin-monitor-pro-for-woocommerce.zip` under **Plugins → Add New → Upload Plugin** and activate it.
 
-Pro shows **"Shipping Cost Monitor Pro needs Shipping Cost Monitor for WooCommerce and WooCommerce to be installed and active."** if either is missing, and stays inactive until they are.
+Pro shows **"Shipping Margin Monitor Pro needs WPEssential Shipping Margin Monitor for WooCommerce and WooCommerce to be installed and active."** if either is missing, and stays inactive until they are.
 
-On the **Plugins** screen the free plugin then shows **Required by: Shipping Cost Monitor Pro for WooCommerce**. WordPress will not let you deactivate the free plugin while Pro is active; deactivate Pro first.
+On the **Plugins** screen the free plugin then shows **Required by: WPEssential Shipping Margin Monitor Pro for WooCommerce**. WordPress will not let you deactivate the free plugin while Pro is active; deactivate Pro first.
 
 ## Where to find it
 
-**WooCommerce → Shipping Cost Monitor** opens the dashboard. On the **Plugins** screen each plugin also shows **Documentation** (this guide) next to **Deactivate**, and the free plugin shows **Dashboard**. The dashboard header has a **Documentation** button too. The cost fields are in every order's edit screen (**WooCommerce → Orders → open an order**).
+**WooCommerce → Shipping Margin Monitor** opens the dashboard. On the **Plugins** screen each plugin also shows **Documentation** (this guide) next to **Deactivate**, and the free plugin shows **Dashboard**. The dashboard header has a **Documentation** button too. The cost fields are in every order's edit screen (**WooCommerce → Orders → open an order**).
 
 ## What you see on day one
 
@@ -45,9 +45,9 @@ Until you record costs, the dashboard shows what customers paid for shipping but
 
 Next: [Key ideas](Key-ideas-evidence-tax-and-currency) explains which costs count. Then [record your first cost](Recording-a-cost-on-an-order).
 
-## Upgrading from a test build named "WPEssential Shipping Cost Monitor"
+## Upgrading from an older build named "Shipping Cost Monitor"
 
-Test builds before version 1.0.0 used a different folder name. If one is still active, the new plugin pauses itself and shows **"Shipping Cost Monitor for WooCommerce is paused because an older build named "WPEssential Shipping Cost Monitor" is active."** Deactivate the old build; your cost records carry over because they are stored on the orders.
+Earlier builds were called "Shipping Cost Monitor" and used a different folder name. If one is still active, the new plugin pauses itself and shows **"WPEssential Shipping Margin Monitor for WooCommerce is paused because an older build of this plugin (named "Shipping Cost Monitor") is active."** Deactivate the older build; your cost records carry over because they are stored on the orders.
 
 ## Removing the plugin
 
